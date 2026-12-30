@@ -146,7 +146,7 @@ Model weights and training datasets are available on Hugging Face.
 If you use this work, please cite:
 
 ```bibtex
-@article{zhu2026failure,
+@inproceedings{zhu2026failure,
     author  = {Zhu, Yijun and Wang, Jianxin and Shen, Chengchao},
     title   = {Failure Profiling and Reachable Trajectory Selection for Reasoning Distillation},
     booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
